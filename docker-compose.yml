@@ -27,7 +27,7 @@ services:
     depends_on:
       - php.local
   php.local:
-    image: acceseo/php-fpm:8.5
+    image: acceseo/php-fpm:8.6
     volumes:
       - .:/app
     # environment:
